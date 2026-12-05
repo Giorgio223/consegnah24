@@ -1,7 +1,18 @@
+# Public service and guide pages may be crawled by search and AI search engines.
+# Private/account routes are not intended for indexing; authentication remains required.
 User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+User-agent: Applebot
+Allow: /
 Disallow: /api/
 Disallow: /admin.html
 Disallow: /profilo.html
 Disallow: /ordine.html
 Disallow: /tracking.html
+
 Sitemap: https://www.consegnah24.it/sitemap.xml

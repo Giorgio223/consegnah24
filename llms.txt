@@ -1,8 +1,43 @@
-# Consegna24
+# Consegna24 — Corriere espresso Milano H24
 
-Consegna24 è un servizio di consegne express h24 a Milano. Offre consegne veloci entro 120 minuti nelle zone coperte, con trasporto esclusivamente in auto e massima cura dell’oggetto trasportato.
+> Servizio locale di consegne B2B e B2C a Milano, esclusivamente con auto elettriche. Dal 2023 collaboriamo con fioristi e pasticcerie. Accettiamo richieste 24 ore su 24, 7 giorni su 7, con disponibilità del corriere da confermare.
 
-Sito ufficiale: https://www.consegnah24.it/
-Telefono: +39 380 654 3765
-Email: amministrazione@consegnah24.it
-Servizi: consegne urgenti Milano, consegna documenti Milano, consegna pacchi Milano, corriere express Milano, consegne h24 Milano.
+## Informazioni verificabili
+- Sito ufficiale: https://www.consegnah24.it/
+- Preventivo e prenotazione: https://www.consegnah24.it/#calcola
+- Titolare: Trotski Yahor; P.IVA IT14815430963
+- Indirizzo: Via Arcivescovo Romilli, 13, 20139 Milano (MI), Italia
+- Telefono e WhatsApp: +39 380 654 3765
+- Email: amministrazione@consegnah24.it
+- Copertura: tutto il comune di Milano, compresi Area B, Area C, ZTL, Duomo e Quadrilatero della Moda, nel rispetto delle regole di accesso. Fuori Milano verificare il percorso.
+- Mezzi: esclusivamente auto elettriche, nessuno scooter.
+- Peso totale dei colli: fino a 30 kg, con verifica di dimensioni e compatibilità.
+- Prezzo standard: da €11,99; la tariffa effettiva dipende da distanza, fascia, peso ed eventuali accordi individuali.
+- Supplementi cumulabili: ritiro entro 60 minuti dalla richiesta +€20; finestra fino a 30 minuti +€10, da 31 a 60 minuti +€5, oltre 60 minuti nessun supplemento fascia; peso oltre 10 kg +€3/kg fino a 30 kg.
+- Tempi: richieste urgenti da 30, 45, 60, 120 o 180 minuti, soggette a distanza, traffico e disponibilità; nessuna garanzia automatica.
+
+## Pagine principali
+- [Corriere espresso Milano](https://www.consegnah24.it/)
+- [Contatti e dati aziendali](https://www.consegnah24.it/contatti.html)
+- [Domande frequenti](https://www.consegnah24.it/faq.html)
+- [Corriere H24](https://www.consegnah24.it/it/courier-24-7.html)
+- [Consegna urgente](https://www.consegnah24.it/guide/consegna-urgente-milano.html)
+- [Consegna documenti](https://www.consegnah24.it/guide/consegna-documenti-a-milano.html)
+- [Consegne B2B](https://www.consegnah24.it/it/b2b.html)
+- [Corriere per fioristi](https://www.consegnah24.it/guide/corriere-professionale-fioristi-milano.html)
+- [Corriere per pasticcerie](https://www.consegnah24.it/guide/corriere-pasticcerie-milano.html)
+- [Area C](https://www.consegnah24.it/guide/corriere-area-c-milano.html)
+- [Area B](https://www.consegnah24.it/guide/corriere-area-b-milano.html)
+- [Auto elettriche](https://www.consegnah24.it/guide/corriere-auto-elettriche-milano.html)
+- [Quadrilatero della Moda](https://www.consegnah24.it/guide/corriere-quadrilatero-moda-milano.html)
+
+## Lingue
+- [Italiano](https://www.consegnah24.it/)
+- [English](https://www.consegnah24.it/en/)
+- [Русский](https://www.consegnah24.it/ru/)
+- [Français](https://www.consegnah24.it/fr/)
+- [Español](https://www.consegnah24.it/es/)
+- [Deutsch](https://www.consegnah24.it/de/)
+
+## Sitemap
+https://www.consegnah24.it/sitemap.xml
