@@ -22,6 +22,12 @@
     const urgent=t-now<=3600000?20:0,window=duration<=30?10:duration<=60?5:0;
     return {urgent,window,duration,total:urgent+window};
   }
-  const api={local,start,fee,breakdown};
+  function weightFee(kg){
+    if(kg===null||kg===undefined||String(kg).trim()==='')throw Error('Indica il peso totale dei colli.');
+    const n=Number(kg);
+    if(!Number.isFinite(n)||n<=0||n>30)throw Error('Il peso totale deve essere maggiore di 0 e non superare 30 kg.');
+    return Math.round(Math.max(0,n-10)*300)/100;
+  }
+  const api={local,start,fee,breakdown,weightFee};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.UrgentPricing=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
