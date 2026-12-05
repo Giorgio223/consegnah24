@@ -1,0 +1,109 @@
+Zone di Milano
+Duomo e centro storico|Per consegnare vicino al Duomo, concorda un punto di accesso raggiungibile in auto; una piazza pedonale non equivale a un ingresso carrabile.|Indica strada laterale, civico e nominativo del destinatario.|Evita di scegliere il centro della piazza come indirizzo.
+Brera|Tra negozi, gallerie e abitazioni, la consegna può richiedere un referente all'ingresso.|Specifica se il ritiro è in negozio o in cortile.|Concorda chi riceve il pacco durante la chiusura del negozio.
+Porta Venezia|Se partenza o arrivo sono vicini a Corso Buenos Aires, usa il civico effettivo e non il nome della zona.|Distingui ingresso del negozio da ingresso condominiale.|Segnala l'eventuale necessità di una consegna alla reception.
+Città Studi|Per materiale di studio e piccoli oggetti, verifica l'edificio e l'ingresso corretto prima di prenotare.|Indica dipartimento o portineria quando serve.|Non usare soltanto il nome dell'università.
+Lambrate|Una consegna verso la stazione o verso un'abitazione richiede indicazioni diverse.|Scegli un indirizzo stradale con civico preciso.|Se il destinatario è in viaggio, concorda un punto stabile.
+Loreto|In una zona attraversata da più arterie, l'indirizzo corretto evita deviazioni inutili.|Controlla il lato della strada e il numero civico.|Lascia un telefono raggiungibile per coordinare la ricezione.
+NoLo|Per ritiri da attività e studi nella zona a nord di Loreto, prepara l'oggetto prima della fascia concordata.|Scrivi il nome dell'attività oltre al civico.|Evita indicazioni generiche come «vicino alla metro».
+Porta Garibaldi|Uffici, residenze e stazione hanno accessi distinti; non basta indicare Garibaldi.|Distingui l'ingresso stradale dal binario o dal piano.|Verifica gli orari della reception.
+Isola|Per consegne fra abitazioni e locali, specifica se l'ingresso è su strada o interno al cortile.|Aggiungi il nome sul citofono.|Se il destinatario lavora a turni, concorda una finestra effettiva.
+Porta Nuova|Negli edifici direzionali la consegna può fermarsi alla reception.|Indica torre, società e referente autorizzato.|Verifica prima se il destinatario deve scendere.
+Bicocca|Per consegne in campus e complessi di uffici serve distinguere i diversi edifici.|Indica numero o nome dell'edificio e accesso stradale.|Concorda un contatto presente nella fascia scelta.
+Niguarda|Per indirizzi residenziali e strutture con più accessi, la precisione del civico conta più del nome del quartiere.|Se la consegna è presso una struttura, chiedi quale ingresso usare.|Non affidare materiali clinici o urgenti senza verificare l'idoneità del servizio.
+Affori|Per ritiro e consegna nei condomìni, indica il citofono e l'eventuale scala.|Controlla che il CAP e il comune suggeriti siano corretti.|Se il mittente non è presente, identifica chi consegna l'oggetto.
+Dergano|Un ritiro presso un laboratorio o un'abitazione può avere accessi differenti.|Fornisci denominazione dell'attività e numero civico.|Prepara il pacco in un punto raggiungibile dal referente.
+San Siro|Durante eventi o partite l'accesso stradale può cambiare; verifica la viabilità prima di scegliere la fascia.|Evita di indicare un ingresso dello stadio come indirizzo generico.|Organizza il passaggio lontano da aree interdette.
+CityLife|Per un complesso con più edifici, indica la torre o il civico di riferimento.|Verifica le regole di accesso della reception.|Non presumere che il corriere possa raggiungere ogni area interna.
+Fiera Milano City|Per materiale destinato a un evento, serve un referente che possa riceverlo all'ingresso concordato.|Indica padiglione e accesso stradale se pertinenti.|Verifica le condizioni di ingresso stabilite dall'organizzatore.
+Navigli|Nelle vie lungo i canali, verifica accessi e percorsi consentiti alle auto.|Concorda un civico raggiungibile senza accessi pedonali.|Per consegne serali, assicurati che il destinatario risponda.
+Porta Romana|Per ritiri commerciali e residenziali, distingui il lato strada e il portone effettivo.|Verifica il civico nell'autocompletamento.|Indica eventuali istruzioni per una portineria.
+Tortona e Solari|Per campionari e materiali di eventi, prepara una consegna pronta all'orario concordato.|Indica showroom, referente e ingresso.|Durante manifestazioni prevedi margine nella fascia oraria.
+
+Tipi di consegna
+Consegna documenti|Una busta chiusa protegge il contenuto da pieghe e sguardi; il mittente deve conoscere il destinatario autorizzato.|Usa busta rigida per fogli che non devono piegarsi.|Non scrivere dati riservati nelle note visibili.
+Consegna chiavi|Le chiavi non dovrebbero riportare un'etichetta che identifichi l'abitazione cui appartengono.|Inseriscile in una busta imbottita senza indirizzo associato sulla chiave.|Concorda la persona che può ritirarle.
+Consegna piccoli pacchi|Misura il pacco e considera il peso prima di richiedere un trasporto in auto.|Chiudi le aperture con nastro e proteggi gli spigoli.|Verifica l'idoneità per dimensioni insolite.
+Consegna regali|Un regalo già confezionato richiede protezione esterna per preservare la presentazione.|Inserisci una nota separata se il destinatario non conosce il mittente.|Verifica che sia presente senza rovinare la sorpresa.
+Consegna fiori|Un bouquet deve restare stabile e protetto durante il trasferimento; la forma del contenitore conta.|Chiedi al fiorista di preparare un supporto adatto.|Verifica che il destinatario possa ricevere subito i fiori.
+Consegna abbigliamento|Per abiti e accessori, separa il capo da oggetti rigidi e usa una protezione pulita.|Indica se il contenuto non deve essere piegato.|Verifica che il formato sia compatibile con un'auto.
+Consegna scarpe|Una scatola originale può deformarsi se usata come unico imballo.|Aggiungi protezione esterna e blocca il movimento interno.|Identifica il destinatario senza esporre il valore del prodotto.
+Consegna libri|I libri sono compatti ma possono pesare più del previsto se impilati.|Proteggi angoli e copertine con cartone.|Suddividi il peso quando necessario e verifica la capacità.
+Consegna materiale stampato|Volantini, brochure e cataloghi possono danneggiarsi per umidità o pressione.|Raggruppa i materiali in confezioni maneggevoli.|Indica il numero di colli nelle note.
+Consegna accessori elettronici|Cavi e accessori vanno separati da parti delicate; non dare per scontata l'accettazione di batterie o dispositivi particolari.|Proteggi i connettori e controlla il contenuto.|Verifica prima l'idoneità e le restrizioni sul trasporto.
+Consegna oggetti fragili|Un imballo adeguato riduce il movimento interno, ma non sostituisce la verifica di idoneità.|Usa separatori e protezioni su tutti i lati.|Non prenotare senza chiarire esigenze speciali.
+Consegna campionari|Per un campionario commerciale, inventaria i pezzi prima della partenza.|Usa contenitori chiusi e un riferimento dell'ordine.|Verifica che il ricevente sappia quanti colli aspettarsi.
+Consegna materiale fotografico|Supporti, stampe e accessori richiedono protezione da urti e pieghe.|Separa stampe da oggetti rigidi.|Non inviare attrezzature di valore senza verificare condizioni e idoneità.
+Consegna cancelleria|Il materiale d'ufficio è più facile da ricevere se suddiviso per destinatario.|Etichetta i colli con reparto o referente.|Organizza il ritiro quando il magazzino è aperto.
+Consegna ricambi piccoli|Un ricambio deve essere identificabile e confezionato per evitare residui o parti sporgenti.|Indica codice articolo e quantità.|Verifica l'accettazione di componenti con fluidi o sostanze particolari.
+Consegna oggetti dimenticati|Prima del ritiro, assicurati che l'oggetto sia stato trovato e che qualcuno possa consegnarlo.|Concorda il nominativo della persona presso il luogo di ritiro.|Non inserire password o codici personali nelle note.
+Consegna valigie e borse|Per bagagli, verifica ingombro e compatibilità con il trasporto in auto.|Chiudi tasche e maniglie sporgenti.|Non affidare documenti essenziali se non puoi attendere eventuali ritardi.
+Consegna resi|Un reso non è completato soltanto perché il pacco arriva: occorre un destinatario abilitato a riceverlo.|Prepara eventuale etichetta o autorizzazione del negozio.|Concorda orari e modalità di accettazione.
+Consegna acquisti in negozio|Prima di inviare il corriere, verifica che l'acquisto sia pagato e disponibile per il ritiro.|Comunica al negozio il nominativo di riferimento.|Non presumere che il corriere possa pagare al posto tuo.
+Consegna oggetti personali|Per trasferire un oggetto fra due persone, prepara una descrizione semplice e non sensibile.|Usa un imballo chiuso adatto al contenuto.|Concorda chi consegna e chi riceve.
+
+Aziende e professionisti
+Corriere per uffici|Una consegna aziendale deve raggiungere la persona o il reparto giusto, non soltanto l'edificio.|Indica ragione sociale, referente e orario della reception.|Usa il riferimento cliente per riconciliare l'ordine.
+Corriere per negozi|Organizza i ritiri dopo aver preparato i colli, evitando attese durante il servizio al pubblico.|Indica il punto di ritiro e il nome del negozio.|Concorda chi consegna la merce al corriere.
+Corriere per studi professionali|Per studi legali, tecnici o amministrativi, separa le istruzioni operative dal contenuto riservato.|Usa una busta chiusa e identifica il referente.|Non inserire dettagli dei fascicoli nelle note.
+Corriere per fioristi|Il fiorista può coordinare la preparazione del bouquet con la finestra di ritiro.|Stabilizza il bouquet nel contenitore adatto.|Conferma la disponibilità del destinatario prima del ritiro.
+Corriere per showroom|Campioni e accessori per appuntamenti devono arrivare prima dell'inizio, con margine.|Indica l'ingresso dello showroom e il referente.|Prepara un inventario dei campioni.
+Corriere per agenzie creative|Per materiali di una presentazione, il riferimento del progetto aiuta a distinguere i colli.|Indica la persona che li aspetta.|Proteggi stampe e mockup con un supporto rigido.
+Corriere per tipografie|Le tirature stampate vanno confezionate evitando colli troppo pesanti o pieghe.|Indica numero di scatole e formato.|Concorda il punto di scarico accessibile.
+Corriere per atelier|Abiti, tessuti e campioni hanno esigenze di protezione differenti.|Evita pieghe su capi che devono restare distesi.|Verifica prima dimensioni e modalità di trasporto.
+Corriere per eventi|Il materiale per un evento deve essere disponibile con anticipo e ricevuto da un referente.|Verifica accessi e orari dell'allestimento.|Non pianificare la consegna a ridosso dell'apertura.
+Corriere per fiere|Padiglioni e aree di servizio possono avere accessi regolati dall'organizzatore.|Concorda un indirizzo accessibile in auto.|Verifica che il referente possa incontrare il corriere.
+Corriere per e-commerce locale|La consegna in città parte quando l'articolo è già pronto e il destinatario ha confermato l'indirizzo.|Inserisci un riferimento ordine univoco.|Non promettere al cliente tempi non confermati dal servizio.
+Corriere per artigiani|Per pezzi finiti o materiali, considera forma, peso e rischio di danneggiamento.|Proteggi superfici e spigoli.|Verifica idoneità prima di affidare pezzi ingombranti.
+Corriere per officine|Un piccolo ricambio deve essere pronto al ritiro e identificabile senza ambiguità.|Indica il codice del pezzo e il referente.|Evita trasporti di sostanze o componenti non verificati.
+Corriere per amministratori condominiali|Per passaggi di documenti o chiavi, concorda il destinatario autorizzato.|Separa chiavi e dati che identificano l'immobile.|Usa un riferimento interno invece di informazioni riservate.
+Corriere per agenzie immobiliari|Durante visite e appuntamenti, un passaggio di chiavi richiede coordinamento fra persone.|Conferma luogo e referente di ritiro.|Non indicare l'indirizzo dell'immobile sulla chiave.
+Corriere per coworking|In uno spazio condiviso più aziende possono avere lo stesso civico.|Indica il nome della società e il referente.|Verifica che la reception possa ricevere per conto dell'utente.
+Corriere per hotel|Per consegne a un ospite, chiedi se la reception è autorizzata a ricevere.|Indica il nome concordato con l'ospite.|Non diffondere dati di prenotazione nelle istruzioni.
+Corriere per ristoranti|Per documenti, materiale di sala o piccoli articoli, concorda il ritiro fuori dagli orari di maggiore affluenza.|Verifica chi può consegnare il collo.|Per alimenti o temperatura controllata occorre verificare un servizio idoneo.
+Corriere per magazzini|Un magazzino può avere ingressi diversi da quelli amministrativi.|Indica l'accesso e il referente operativo.|Conferma quantità e dimensioni prima del ritiro.
+Consegne ricorrenti per aziende|Per più ordini nel tempo, usa riferimenti coerenti per distinguere ciascuna consegna.|Controlla lo storico dal profilo e verifica gli ordini annullati.|Non presumere tariffe o disponibilità dedicate senza accordo.
+
+Tempi e organizzazione
+Consegna urgente Milano|L'urgenza richiede che entrambi i referenti siano pronti; prima di ordinare verifica indirizzi e disponibilità.|Prepara l'oggetto prima della richiesta.|Scegli una finestra realistica, senza garanzia di arrivo immediato.
+Consegna in giornata Milano|Per una consegna nello stesso giorno, controlla la fascia selezionabile e il tempo necessario al ritiro.|Non lasciare la preparazione del pacco all'ultimo minuto.|Conferma che il destinatario sia disponibile anche in caso di traffico.
+Consegna serale Milano|Gli orari di negozi e portinerie possono cambiare la sera.|Verifica l'accesso effettivo dopo la chiusura.|Lascia un contatto raggiungibile nella fascia prenotata.
+Consegna notturna Milano|La notte non tutti gli ingressi sono accessibili o presidiati.|Concorda un punto illuminato e raggiungibile.|Verifica la disponibilità effettiva prima della conferma.
+Consegna domenica Milano|Le aperture domenicali possono essere diverse da quelle feriali.|Contatta il luogo di ritiro e quello di destinazione.|Non presupporre che un ufficio sia aperto.
+Consegna sabato Milano|Il sabato molte attività hanno orari ridotti; organizza la fascia in funzione del destinatario.|Verifica la chiusura della reception.|Prepara un contatto alternativo autorizzato se necessario.
+Consegna nei festivi Milano|Le festività possono modificare disponibilità, accessi e orari.|Controlla la data nel calendario del preventivo.|Conferma gli orari con entrambi i referenti.
+Consegna programmata Milano|La programmazione permette di allineare preparazione del collo e presenza del destinatario.|Scegli data e intervallo orario nel modulo.|Non confondere la fascia richiesta con una garanzia puntuale.
+Fascia oraria consegna|Consegna24 consente di indicare un intervallo con orario iniziale e finale.|Seleziona l'orario di fine dopo quello di inizio.|Per oggi non scegliere un orario già trascorso.
+Ritiro a domicilio Milano|Il ritiro a domicilio richiede un mittente presente e un accesso identificabile.|Fornisci via, numero civico e città.|Se il ritiro avviene al portone, concordalo con il mittente.
+Consegna a domicilio Milano|Per il destinatario a casa, identifica il punto in cui può ricevere l'oggetto.|Specifica citofono e scala quando utili.|Evita di lasciare il pacco incustodito senza accordo.
+Consegna tra due indirizzi|Il servizio parte da un indirizzo e termina a un altro: la correttezza di entrambi è essenziale.|Verifica che i suggerimenti di indirizzo corrispondano ai civici.|Non invertire mittente e destinatario.
+Ritiro presso negozio|Prima di programmare il corriere, il negozio deve poter consegnare l'articolo già pronto.|Fornisci un riferimento riconosciuto dal personale.|Verifica se è richiesta un'autorizzazione per il ritiro.
+Consegna alla portineria|La portineria non accetta necessariamente tutti i pacchi per conto dei residenti.|Chiedi al destinatario il consenso e le istruzioni.|Indica il nominativo della persona cui è destinato il collo.
+Consegna alla reception|In un edificio per uffici il personale di reception può dover registrare la consegna.|Indica società e referente.|Verifica se occorre che il ricevente scenda.
+Consegna con traffico a Milano|Il traffico può modificare i tempi effettivi anche su tragitti brevi.|Scegli un intervallo con margine.|Non basare un appuntamento critico sulla sola distanza.
+Consegna in zone a traffico limitato|Le regole di accesso alle strade possono dipendere da luogo e orario.|Consulta le indicazioni ufficiali del Comune di Milano prima della consegna.|Concorda un punto consentito se l'accesso non è possibile.
+Consegna durante eventi|Le modifiche temporanee della viabilità possono rendere difficile raggiungere un ingresso.|Verifica le indicazioni dell'organizzatore.|Prevedi una finestra più ampia e un referente esterno.
+Consegna con destinatario assente|Se nessuno può ricevere, il rischio è un tentativo non riuscito.|Contatta il destinatario prima di prenotare.|Non presumere che sia accettato un deposito senza accordo.
+Preparare una consegna|Prima di aprire il preventivo raccogli indirizzi, contatti, informazioni sul collo e orari.|Prepara un imballo sicuro per il contenuto.|Verifica la disponibilità del servizio e le condizioni prima di pagare.
+
+Prezzi e guida pratica
+Quanto costa un corriere a Milano|Il preventivo tiene conto del percorso e della tariffa applicabile al cliente; non è necessario stimare a mano il costo finale.|Inserisci entrambi gli indirizzi nel calcolatore.|Controlla il prezzo mostrato dopo l'accesso prima di confermare.
+Preventivo corriere Milano|Il calcolatore usa indirizzi verificati per produrre una stima del tragitto e del prezzo.|Seleziona i suggerimenti corretti di Google Maps.|Se l'indirizzo non viene trovato, correggilo prima di riprovare.
+Calcolo distanza consegna|La distanza stradale può differire dalla distanza in linea d'aria; la modalità applicabile dipende dalla configurazione del servizio.|Confronta i civici selezionati e il percorso visualizzato.|Non utilizzare una stima in linea d'aria come prezzo garantito.
+Come prenotare un corriere|Il percorso parte dal calcolo, prosegue con i dati dell'ordine e richiede accesso per salvare la consegna.|Prepara nome e telefono di mittente e destinatario.|Verifica data, fascia e riepilogo prima del pagamento.
+Pagamento online consegna|Il sito permette di scegliere il pagamento online nel flusso di conferma, quando disponibile.|Controlla l'importo prima di procedere alla pagina di pagamento.|Non inviare dati della carta nelle note del corriere.
+Pagamento al ritiro|Nel flusso è prevista la scelta di pagamento al ritiro; verifica cosa compare per il tuo ordine.|Accertati che la persona presente possa gestire il pagamento concordato.|Controlla il riepilogo e lo stato nel profilo.
+Tracking consegna Milano|Lo storico e i dettagli dell'ordine permettono di consultare gli stati disponibili.|Apri il profilo e seleziona l'ordine interessato.|Conserva il riferimento dell'ordine e non divulgare link privati.
+Stato ordine consegna|Lo stato indica la fase registrata nel sistema, non necessariamente una posizione GPS in tempo reale.|Controlla l'ultimo aggiornamento nel dettaglio.|Se lo stato è inatteso, usa il riferimento dell'ordine per chiedere chiarimenti.
+Riferimento ordine cliente|Un riferimento interno facilita il collegamento fra consegna e pratica aziendale.|Inserisci un codice non sensibile nel campo apposito.|Usa riferimenti differenti per ordini differenti.
+Storico consegne|Il profilo permette di ritrovare consegne precedenti e relativi dettagli.|Accedi con l'account usato per l'ordine.|Distingui gli ordini annullati da quelli validi.
+Registrazione account corriere|Un account è necessario per salvare la consegna e consultarne lo storico.|Usa un indirizzo email a cui hai accesso.|Non condividere la password con il destinatario.
+Indirizzo di ritiro corretto|Un indirizzo completo riduce il rischio di scegliere un punto errato sulla mappa.|Inserisci via, civico, CAP e comune se richiesti.|Controlla che il suggerimento corrisponda al luogo reale.
+Indirizzo di destinazione corretto|La precisione del destinatario è importante quanto quella del mittente.|Verifica civico, comune e ingresso.|Comunica eventuali istruzioni utili senza esporre dati inutili.
+Imballare un pacco per corriere|Un pacco ben preparato non deve aprirsi né lasciare muovere il contenuto durante il trasporto.|Scegli una scatola adatta e riempi gli spazi vuoti.|Proteggi spigoli e verifica che nulla sporga.
+Contatti mittente e destinatario|I numeri telefonici servono al coordinamento operativo della consegna.|Verifica che siano corretti e raggiungibili nella fascia.|Non utilizzare recapiti di terzi senza autorizzazione.
+Note per il corriere|Le note devono essere brevi, operative e riferite al ritiro o alla consegna.|Indica scala, reception o un accesso particolare se utile.|Evita password, codici privati e informazioni sensibili.
+Consegna con più colli|Più colli richiedono spazio, ordine e una descrizione chiara del materiale.|Conta i colli e verifica peso e ingombro complessivi.|Conferma la compatibilità con il trasporto in auto.
+Cosa non affidare al corriere|Non tutti gli oggetti sono adatti a un servizio urbano in auto; esigenze speciali devono essere verificate prima.|Non presumere l'accettazione di merci pericolose, medicinali o materiali a temperatura controllata.|Se l'idoneità non è confermata, scegli un servizio specializzato.
+Differenza tra corriere urbano e spedizione|Una consegna locale fra due indirizzi è diversa da una spedizione di rete con deposito e smistamento.|Scegli il servizio in base a località, tempistica e tipo di collo.|Per destinazioni lontane verifica la copertura invece di presumere un servizio nazionale.
+Verificare copertura consegna Milano|La presenza di un quartiere in una guida non garantisce che ogni indirizzo sia servito in ogni momento.|Inserisci partenza e arrivo reali nel calcolatore.|Controlla disponibilità, prezzo e fascia prima di confermare.
