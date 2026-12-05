@@ -1,7 +1,9 @@
 const { authUser, getSingle, sendError } = require('../lib/api-helpers');
 const CUTOFF = Date.parse('2026-07-12T14:57:29Z');
 
+const createOrder = require('../lib/create-order');
 module.exports = async (req, res) => {
+  if (req.method === 'POST') return createOrder(req, res);
   if (req.method !== 'GET') return res.status(405).json({ error: 'Method not allowed' });
   try {
     const user = await authUser(req);
