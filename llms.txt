@@ -4,5 +4,5 @@ Consegna24 è un servizio di consegne express h24 a Milano. Offre consegne veloc
 
 Sito ufficiale: https://www.consegnah24.it/
 Telefono: +39 380 654 3765
-Email: info@consegnah24.it
+Email: amministrazione@consegnah24.it
 Servizi: consegne urgenti Milano, consegna documenti Milano, consegna pacchi Milano, corriere express Milano, consegne h24 Milano.

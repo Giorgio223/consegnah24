@@ -3,6 +3,7 @@ const CUTOFF = Date.parse('2026-07-12T14:57:29Z');
 
 const createOrder = require('../lib/create-order');
 module.exports = async (req, res) => {
+  if (req.method === 'GET' && req.query?.clock === '1') {res.setHeader('Cache-Control','no-store');return res.status(200).json({now:Date.now()});}
   if (req.method === 'POST') return createOrder(req, res);
   if (req.method !== 'GET') return res.status(405).json({ error: 'Method not allowed' });
   try {

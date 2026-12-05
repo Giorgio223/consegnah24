@@ -13,7 +13,15 @@
     if(t<now)throw Error('L’orario iniziale non può essere nel passato.');
     return t;
   }
-  function fee(date,time,now=Date.now()){return start(date,time,now)-now<3600000?20:0}
-  const api={local,start,fee};
+  function fee(date,time,now=Date.now()){return start(date,time,now)-now<=3600000?20:0}
+  function breakdown(date,from,to,now=Date.now()){
+    const t=start(date,from,now);
+    const mins=v=>{if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(v))throw Error('Orario non valido.');return Number(v.slice(0,2))*60+Number(v.slice(3))};
+    const duration=(mins(to)-mins(from)+1440)%1440;
+    if(!duration)throw Error('Scegli due orari diversi.');
+    const urgent=t-now<=3600000?20:0,window=duration<=30?10:duration<=60?5:0;
+    return {urgent,window,duration,total:urgent+window};
+  }
+  const api={local,start,fee,breakdown};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.UrgentPricing=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

@@ -1,19 +1,7 @@
 User-agent: *
-Allow: /
-
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
+Disallow: /api/
+Disallow: /admin.html
+Disallow: /profilo.html
+Disallow: /ordine.html
+Disallow: /tracking.html
 Sitemap: https://www.consegnah24.it/sitemap.xml
