@@ -9,30 +9,34 @@ function initGooglePlaces(){if(!window.google?.maps?.places)return;const opts={c
 window.initGooglePlaces=initGooglePlaces;
 async function resolveAddress(field,input){if(selected[field])return selected[field];const q=input.value.trim();if(q.length<4)throw Error('Inserisci via, civico e città.');if(!window.googleGeocoder)throw Error('Google Maps non è ancora pronto. Riprova tra qualche secondo.');return new Promise((resolve,reject)=>googleGeocoder.geocode({address:q,componentRestrictions:{country:'IT'}},(r,s)=>{if(s==='OK'&&r?.[0]){const p=normalizePlace(r[0],q);selected[field]=p;input.value=p.label;resolve(p)}else reject(Error('Indirizzo non trovato.'))}))}
 async function calculateDrivingRoute(from,to){
-  if(!window.google?.maps?.importLibrary)throw Error('Google Maps non è pronto. Riprova tra qualche secondo.');
-  try{
-    const {Route}=await google.maps.importLibrary('routes');
-    const {routes}=await Route.computeRoutes({
-      origin:{lat:Number(from.lat),lng:Number(from.lon)},
-      destination:{lat:Number(to.lat),lng:Number(to.lon)},
-      travelMode:'DRIVING',
-      routingPreference:'TRAFFIC_UNAWARE',
-      fields:['distanceMeters','path']
-    });
-    const route=routes?.[0];
-    const meters=Number(route?.distanceMeters);
-    if(!route||!Number.isFinite(meters)||meters<=0)throw Error('Percorso stradale non disponibile.');
-    const path=(route.path||[]).map(point=>{
-      const raw=typeof point?.toJSON==='function'?point.toJSON():point;
-      const lat=typeof raw?.lat==='function'?raw.lat():raw?.lat;
-      const lng=typeof raw?.lng==='function'?raw.lng():raw?.lng;
-      return [Number(lat),Number(lng)];
-    }).filter(([lat,lng])=>Number.isFinite(lat)&&Number.isFinite(lng));
-    return {km:meters/1000,path};
-  }catch(error){
-    console.error('Google Routes error:',error);
-    throw Error('Impossibile calcolare il percorso in auto. Verifica che Routes API sia attiva in Google Cloud e riprova.');
+  if(!window.google?.maps?.importLibrary)throw Error('Google Maps non è ancora pronto. Riprova tra qualche secondo.');
+  if(Number(from.lat)===Number(to.lat)&&Number(from.lon)===Number(to.lon))throw Error('Ritiro e destinazione coincidono. Verifica i due indirizzi.');
+  const request={origin:{lat:Number(from.lat),lng:Number(from.lon)},destination:{lat:Number(to.lat),lng:Number(to.lon)},travelMode:'DRIVING',routingPreference:'TRAFFIC_UNAWARE',fields:['distanceMeters','path']};
+  let last;
+  for(let attempt=0;attempt<2;attempt++){
+    try {
+      const {Route}=await google.maps.importLibrary('routes');
+      const {routes}=await Route.computeRoutes(request);
+      const route=routes?.[0],meters=Number(route?.distanceMeters);
+      if(!route||!Number.isFinite(meters)||meters<=0){const e=Error('Nessun percorso stradale trovato. Verifica gli indirizzi.');e.code='NO_ROUTE';throw e}
+      const path=(route.path||[]).map(point=>{
+        const raw=typeof point?.toJSON==='function'?point.toJSON():point;
+        return [Number(typeof raw?.lat==='function'?raw.lat():raw?.lat),Number(typeof raw?.lng==='function'?raw.lng():raw?.lng)];
+      }).filter(([lat,lng])=>Number.isFinite(lat)&&Number.isFinite(lng));
+      return {km:meters/1000,path};
+    } catch(error){
+      last=error;
+      const reason=String(error?.code||'')+' '+String(error?.message||'');
+      console.error('Google Routes error:',reason);
+      if(/NO_ROUTE|ZERO_RESULTS|INVALID_ARGUMENT|INVALID_REQUEST|PERMISSION_DENIED|REQUEST_DENIED|UNAUTHENTICATED|API_KEY|RESOURCE_EXHAUSTED|OVER_QUERY_LIMIT|403|429/i.test(reason))break;
+      if(attempt===0){$.quoteStatus.textContent='Percorso temporaneamente non disponibile. Nuovo tentativo…';await new Promise(r=>setTimeout(r,700))}
+    }
   }
+  if(last?.code==='NO_ROUTE')throw last;
+  const reason=String(last?.code||'')+' '+String(last?.message||'');
+  if(/PERMISSION_DENIED|REQUEST_DENIED|UNAUTHENTICATED|API_KEY|403/i.test(reason))throw Error('Servizio di calcolo percorso non disponibile. Contattaci per un preventivo.');
+  if(/INVALID_ARGUMENT|INVALID_REQUEST|ZERO_RESULTS/i.test(reason))throw Error('Percorso non disponibile per questi indirizzi. Controlla via, civico e città.');
+  throw Error('Calcolo del percorso temporaneamente non disponibile. Riprova oppure contattaci per un preventivo.');
 }
 const AIR_CLIENT_EMAILS=new Set(['info@bull.bo.it','info@flowermarket.it']);
 function isAirClient(user){return AIR_CLIENT_EMAILS.has(String(user?.email||'').trim().toLowerCase())}
@@ -56,7 +60,7 @@ async function refreshNav(){const u=await getUser();currentTariffMode=isAirClien
 $.loginBtn.onclick=()=>openAuth('login');$.registerBtn.onclick=()=>openAuth('register');document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>el(b.dataset.close).classList.remove('show'));
 $.authForm.onsubmit=async e=>{e.preventDefault();$.authSubmit.disabled=true;$.authStatus.textContent='Attendi...';try{const email=$.emailInput.value.trim().toLowerCase(),password=$.passwordInput.value;const r=authMode==='register'?await db.auth.signUp({email,password,options:{data:{name:$.nameInput.value.trim()}}}):await db.auth.signInWithPassword({email,password});if(r.error)throw r.error;$.authStatus.className='success';$.authStatus.textContent='Accesso effettuato.';setTimeout(()=>{$.authModal.classList.remove('show');refreshNav()},400)}catch(err){$.authStatus.className='error';$.authStatus.textContent=err.message}finally{$.authSubmit.disabled=false}};
 if($.useLastPickupBtn)$.useLastPickupBtn.onclick=async()=>{if(!lastPickupAddress)return;$.lastPickupStatus.textContent='Verifico l’indirizzo con Google Maps...';try{$.fromInput.value=lastPickupAddress;selected.from=null;await resolveAddress('from',$.fromInput);$.lastPickupStatus.textContent='Ultimo indirizzo inserito e verificato.';$.fromInput.focus()}catch(err){$.lastPickupStatus.textContent='Indirizzo inserito: seleziona un suggerimento Google per confermarlo.';$.fromInput.focus()}};
-$.quoteForm.onsubmit=async e=>{e.preventDefault();$.quoteStatus.textContent='Calcolo...';try{await syncClock();const u=await getUser();currentTariffMode=isAirClient(u)?'storico':await getEffectiveTariffMode(u);const f=await resolveAddress('from',$.fromInput),t=await resolveAddress('to',$.toInput),a=[f.lat,f.lon],b=[t.lat,t.lon],route=isAirClient(u)?{km:calculateAirKm(f,t),path:[a,b]}:await calculateDrivingRoute(f,t),d=route.km,p=calculateDeliveryPriceByMode(d,currentTariffMode);quote={from:f.label,to:t.label,km:d,price:p};draw(a,b,route.path);$.sumFrom.textContent=quote.from;$.sumTo.textContent=quote.to;$.sumPrice.textContent=euro(p);$.sumKm.textContent=d.toFixed(1).replace('.',',')+(isAirClient(u)?' km in linea d’aria':' km su strada');setupDeliveryTimeRange();$.priceModal.classList.add('show');$.quoteStatus.textContent='Prezzo calcolato.';window.consegnaAnalytics?.('quote_calculated')}catch(err){$.quoteStatus.textContent=err.message}};
+$.quoteForm.onsubmit=async e=>{e.preventDefault();const button=$.quoteForm.querySelector('button[type=submit]');if(button.disabled)return;button.disabled=true;$.quoteStatus.classList.remove('error');$.quoteStatus.textContent='Calcolo...';try{await syncClock();const u=await getUser();currentTariffMode=isAirClient(u)?'storico':await getEffectiveTariffMode(u);const f=await resolveAddress('from',$.fromInput),t=await resolveAddress('to',$.toInput),a=[f.lat,f.lon],b=[t.lat,t.lon],route=isAirClient(u)?{km:calculateAirKm(f,t),path:[a,b]}:await calculateDrivingRoute(f,t),d=route.km,p=calculateDeliveryPriceByMode(d,currentTariffMode);quote={from:f.label,to:t.label,km:d,price:p};draw(a,b,route.path);$.sumFrom.textContent=quote.from;$.sumTo.textContent=quote.to;$.sumPrice.textContent=euro(p);$.sumKm.textContent=d.toFixed(1).replace('.',',')+(isAirClient(u)?' km in linea d’aria':' km su strada');setupDeliveryTimeRange();$.priceModal.classList.add('show');$.quoteStatus.textContent='Prezzo calcolato.';window.consegnaAnalytics?.('quote_calculated')}catch(err){$.quoteStatus.classList.add('error');$.quoteStatus.textContent=err.message}finally{button.disabled=false}};
 function makeTrackingToken(){const bytes=new Uint8Array(24);crypto.getRandomValues(bytes);return Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('')}
 async function createOrder(method){const u=await getUser();if(!u){$.priceModal.classList.remove('show');openAuth('login');throw Error('Accedi prima di salvare la consegna.')}if(!quote)throw Error('Calcola prima il prezzo della consegna.');if(!$.orderForm.reportValidity())throw Error('Completa i dati.');selectedDeliveryRange();const expected=quote.price;const {data:s}=await db.auth.getSession();const headers={'Content-Type':'application/json','Authorization':'Bearer '+s.session?.access_token};const response=await fetch('/api/get-my-tariff',{method:'POST',headers,body:JSON.stringify({method,km:quote.km,expected_price:expected,pickup_address:quote.from,delivery_address:quote.to,sender_name:$.senderName.value,sender_phone:$.senderPhone.value,receiver_name:$.receiverName.value,receiver_phone:$.receiverPhone.value,customer_reference:$.customerReference.value,package_description:$.packageText.value,weight_kg:$.weightKg.value,date:$.deliveryDate.value,from:$.deliveryTimeFrom.value,to:$.deliveryTimeTo.value})});const data=await response.json();if(!response.ok){if(response.status===409){quote.price=data.price;$.sumPrice.textContent=euro(data.price);el('urgentFee').textContent=feeText(data.fees)}throw Error(data.error||'Errore ordine');}fetch('/api/initialize-order-tracking',{method:'POST',headers,body:JSON.stringify({order_id:data.id})}).catch(()=>{});fetch('/api/send-telegram-notification',{method:'POST',headers,body:JSON.stringify({order_id:data.id})}).catch(()=>{});window.consegnaAnalytics?.('order_created',{payment_method:method});return data}
 $.orderForm.onsubmit=async e=>{e.preventDefault();try{$.orderStatus.textContent='Apro il pagamento...';const o=await createOrder('card'),{data:s}=await db.auth.getSession(),r=await fetch('/api/create-checkout-session',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+s.session.access_token},body:JSON.stringify({order_id:o.id})}),j=await r.json();if(!r.ok)throw Error(j.error||'Errore Stripe');location.href=j.url}catch(err){$.orderStatus.className='error';$.orderStatus.textContent=err.message}};
