@@ -1,0 +1,19 @@
+(function(root){
+  const zone='Europe/Rome', formatter=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  function parts(t){return Object.fromEntries(formatter.formatToParts(new Date(t)).map(p=>[p.type,p.value]))}
+  function local(t){const p=parts(t);return p.year+'-'+p.month+'-'+p.day+'T'+p.hour+':'+p.minute}
+  function start(date,time,now=Date.now()){
+    const target=date+'T'+time;
+    if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(target))throw Error('Data o ora non valida.');
+    const utc=Date.parse(target+'Z');
+    if(!Number.isFinite(utc))throw Error('Data o ora non valida.');
+    const matches=[utc-3600000,utc-7200000].filter(t=>local(t)===target);
+    if(!matches.length)throw Error('Orario non valido a Milano.');
+    const t=matches.find(t=>t>=now)??matches[0];
+    if(t<now)throw Error('L’orario iniziale non può essere nel passato.');
+    return t;
+  }
+  function fee(date,time,now=Date.now()){return start(date,time,now)-now<3600000?20:0}
+  const api={local,start,fee};
+  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.UrgentPricing=api;
+})(typeof globalThis!=='undefined'?globalThis:this);

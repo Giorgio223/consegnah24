@@ -42,6 +42,7 @@ s=re.sub(r'<!-- INTERNATIONAL-FOOTER -->.*?<!-- /INTERNATIONAL-FOOTER -->','',s,
 s=s.replace('<nav aria-label="Guide alle consegne"','<!-- INTERNATIONAL-FOOTER --><section class="intl-footer-services"><h3>Servizi per aziende e privati</h3>'+cards('it')+switch('it',None)+'</section><!-- /INTERNATIONAL-FOOTER --><nav aria-label="Guide alle consegne"',1)
 home.write_text(s)
 ns='http://www.sitemaps.org/schemas/sitemap/0.9';E.register_namespace('',ns);E.register_namespace('xhtml','http://www.w3.org/1999/xhtml')
+previous=E.parse(root/'sitemap.xml').getroot()
 xml=E.Element('{'+ns+'}urlset')
 def add(path,key=None,alternate=False):
  el=E.SubElement(xml,'{'+ns+'}url');E.SubElement(el,'{'+ns+'}loc').text=base+path
@@ -52,5 +53,8 @@ for p in sorted((root/'guide').glob('*.html')):
 for l in langs:
  add(url(l),alternate=True)
  for k in data:add(url(l,k),k,True)
+existing={x.text for x in xml.findall('.//{*}loc')}
+for el in previous:
+ if el.find('{*}loc').text not in existing:xml.append(el)
 (root/'sitemap.xml').write_bytes(E.tostring(xml,encoding='utf-8',xml_declaration=True))
 print('URLs:',len(xml),'localized service pages:',len(data)*len(langs),'language landing pages:',len(langs))
