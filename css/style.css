@@ -83,3 +83,5 @@ html{scroll-behavior:smooth}
 
 #quoteStatus.error{color:#b91c1c;font-weight:650}
 #quoteForm button:disabled{opacity:.72;cursor:wait}
+
+.invoiceBox{border:1px solid var(--line);border-radius:18px;padding:0 16px;margin:17px 0}.invoiceBox .confirmCheck{margin:16px 0;cursor:pointer}.invoiceBox fieldset{border:0;margin:0;padding:0 0 16px;min-width:0}.invoiceBox fieldset[hidden]{display:none}.invoiceBox legend{padding:0 0 12px;font-weight:900}.invoiceBox .field{margin:0}.invoiceBox .field label{line-height:18px}.invoiceBox .field label .muted{line-height:inherit}.invoiceTag{margin-top:7px;font-size:13px;font-weight:850;color:#6b4f00}

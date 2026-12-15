@@ -116,3 +116,9 @@ Novità:
 
 ## Fatturato azienda: città di destinazione
 Il riepilogo economico raggruppa gli ordini per prezzo e città di destinazione. La città è inclusa anche nei fogli Excel (riepilogo, dettaglio e annullati) e nel report stampabile/PDF.
+
+
+## Richiesta fattura
+Prima del pagamento (online o al ritiro) il cliente può selezionare **Voglio ricevere la fattura** e inserire ragione sociale, Partita IVA, sede legale e codice SDI o PEC. I dati sono verificati nel browser e sul server (`js/invoice.js`), salvati in `orders.invoice_data` e mostrati in admin, dettaglio ordine e notifica Telegram. La fattura non viene emessa automaticamente.
+
+Prima del deploy eseguire nel Supabase SQL Editor `sql/003_invoice_data.sql`.

@@ -350,7 +350,7 @@ function render(){
 
   el('orders').innerHTML=rows.length?rows.map(o=>`<article class="orderCard">
     <div class="orderTop">
-      <div>${o.customer_reference?`<div class="customerRef">Numero ordine: ${esc(o.customer_reference)}</div>`:''}<div class="route">${esc(o.pickup_address||'-')} → ${esc(o.delivery_address||'-')}</div><div class="orderMeta"><span class="plannedDate">Consegna ${esc(formatPlannedDate(o))}</span>${orderDeliveryTime(o)?` · <span class="plannedTime">${esc(orderDeliveryTime(o))}</span>`:''} · ${esc(o.user_email||'-')} · ${esc(euro(o.price))}</div></div>
+      <div>${o.customer_reference?`<div class="customerRef">Numero ordine: ${esc(o.customer_reference)}</div>`:''}<div class="route">${esc(o.pickup_address||'-')} → ${esc(o.delivery_address||'-')}</div><div class="orderMeta"><span class="plannedDate">Consegna ${esc(formatPlannedDate(o))}</span>${orderDeliveryTime(o)?` · <span class="plannedTime">${esc(orderDeliveryTime(o))}</span>`:''} · ${esc(o.user_email||'-')} · ${esc(euro(o.price))}</div>${o.invoice_data?`<div class="invoiceTag">🧾 Fattura richiesta · P.IVA ${esc(o.invoice_data.vat_number)} · ${esc(o.invoice_data.company)}</div>`:''}</div>
       ${statusBadge(o.status)}
     </div>
     <div class="orderActions">
