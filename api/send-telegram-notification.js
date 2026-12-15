@@ -1,4 +1,5 @@
 const { createClient } = require('@supabase/supabase-js');
+const { rows: invoiceRows } = require('../js/invoice');
 
 const supabaseAdmin = createClient(
   process.env.SUPABASE_URL,
@@ -47,7 +48,9 @@ function buildMessage(order) {
     `<b>Mittente:</b> ${escapeHtml(order.sender_name || '-')} · ${escapeHtml(order.sender_phone || '-')}`,
     `<b>Destinatario:</b> ${escapeHtml(order.receiver_name || '-')} · ${escapeHtml(order.receiver_phone || '-')}`,
     '',
-    `<b>Cosa manda / note:</b> ${escapeHtml(order.package_description || '-')}`
+    `<b>Cosa manda / note:</b> ${escapeHtml(order.package_description || '-')}`,
+    order.invoice_data ? '\n🧾 <b>FATTURA RICHIESTA</b>' : null,
+    ...invoiceRows(order.invoice_data).map(([label, value]) => `<b>${label}:</b> ${escapeHtml(value)}`)
   ].filter(Boolean).join('\n');
 }
 
