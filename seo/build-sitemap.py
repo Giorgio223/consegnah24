@@ -8,7 +8,7 @@ tree=E.Element('{'+ns+'}urlset')
 seen=set()
 for p in sorted(root.rglob('*.html')):
  rel=p.relative_to(root)
- if rel.parts[0] not in ('it','en','fr','es','de','ru','guide') and rel.as_posix() not in ('index.html','faq.html','contatti.html'):continue
+ if rel.parts[0] not in ('it','en','fr','es','de','ru','guide','blog') and rel.as_posix() not in ('index.html','faq.html','contatti.html'):continue
  s=p.read_text()
  if re.search(r'<meta\s+name="robots"\s+content="[^"]*noindex',s,re.I):continue
  m=re.search(r'<link rel="canonical" href="([^"]+)"',s)
